@@ -1,10 +1,10 @@
 <a name="readme-top"></a>
 
-<a href="https://aayushbharti.in/projects/keythm/intro-5701bdb0.mp4">
-  <img width="1440" alt="Play the 36-second Keythm intro film (sound on)" src=".github/images/intro-film.png" />
+<a href="https://github.com/morani20/keythm/blob/main/.github/intro-5701bdb0.mp4">
+  <img width="1440" alt="Play the 36-second Keythm intro film (sound on)" src=".github/intro-film.png" />
 </a>
 
-<p align="center"><a href="https://aayushbharti.in/projects/keythm/intro-5701bdb0.mp4">▶ Watch the 36-second film</a> · sound on</p>
+<p align="center"><a href="https://github.com/morani20/keythm/blob/main/.github/intro-5701bdb0.mp4">▶ Watch the 36-second film</a> · sound on</p>
 
 <p align="center">
   <h3 align="center">Keythm</h3>
@@ -44,7 +44,9 @@
   <a href="https://github.com/morani20/keythm/pulls">
     <img src="https://img.shields.io/github/issues-pr/morani20/keythm?color=brightgreen&label=PRs" alt="Pull Requests">
   </a>
-  <img src="https://img.shields.io/github/deployments/morani20/keythm/Production?logo=vercel&label=Website" alt="Deployment Status">
+  <a href="https://keythm-morani.netlify.app/">
+    <img src="https://img.shields.io/badge/Website-Netlify-00C7B7?logo=netlify&logoColor=white" alt="Website">
+  </a>
 </p>
 
 <details>
