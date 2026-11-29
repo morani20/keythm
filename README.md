@@ -1,12 +1,12 @@
 <a name="readme-top"></a>
 
 <p align="center">
-  <a href="https://github.com/morani20/keythm/blob/main/public/projects/keythm/intro-5701bdb0.mp4">
+  <a href="https://youtu.be/EOD64Al5OI8">
     <img width="1440" alt="Play the 36-second Keythm intro film (sound on)" src=".github/intro-film.png" />
   </a>
 </p>
 
-<p align="center"><a href="https://github.com/morani20/keythm/blob/main/public/projects/keythm/intro-5701bdb0.mp4">▶ Watch the 36-second film</a> · sound on</p>
+<p align="center"><a href="https://youtu.be/EOD64Al5OI8">▶ Watch the 36-second film</a> · sound on</p>
 
 <p align="center">
   <h3 align="center">Keythm</h3>
